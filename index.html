@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>jQuery Lesson 01</title>
+  <script src="JS/jquery-3.7.1.min.js"></script>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f9f9f9; color: #333; margin: 0; padding: 24px; }
+    .card { background: white; border: 1px solid #ddd; border-radius: 8px; padding: 18px; margin-bottom: 18px; box-shadow: 0 2px 8px rgba(0,0,0,0.05); }
+    .demo-box { width: 100%; max-width: 320px; padding: 20px; margin: 12px 0; border-radius: 6px; background: #e3f2fd; border: 1px solid #90caf9; }
+    .highlight { background: #fff9c4; border-color: #fbc02d; }
+    .button-row button { margin: 4px; }
+    .status { margin-top: 12px; padding: 10px; background: #e8f5e9; border: 1px solid #c8e6c9; border-radius: 4px; }
+    .small-note { color: #555; font-size: 0.95rem; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>jQuery Lesson 01</h1>
+    <p>Practice selectors, events, DOM changes, and effects with jQuery.</p>
+    <div id="status" class="status">Ready to learn jQuery!</div>
+  </div>
+
+  <div class="card">
+    <h2>1. Selectors and Text</h2>
+    <p id="greeting">This text will update when the page loads.</p>
+    <button id="change-text" type="button">Change greeting</button>
+    <button id="show-html" type="button">Show HTML</button>
+    <p id="html-result" class="status" style="margin-top:12px;">Greeting HTML will appear here when you click Show HTML.</p>
+    <p class="small-note">Use <code>$(selector)</code> to select elements.</p>
+  </div>
+
+  <div class="card">
+    <h2>2. Events</h2>
+    <button id="click-me" type="button">Click me</button>
+    <input id="name-input" type="text" placeholder="Type your name" />
+    <p id="typed-name">Your name will appear here.</p>
+    <p class="small-note">jQuery makes event handling easy with <code>.on()</code>.</p>
+  </div>
+
+  <div class="card">
+    <h2>3. Effects</h2>
+    <div class="demo-box">Animate me with hide/show/toggle.</div>
+    <div class="button-row">
+      <button id="hide-box" type="button">Hide</button>
+      <button id="show-box" type="button">Show</button>
+      <button id="toggle-box" type="button">Toggle</button>
+      <button id="fade-box" type="button">Fade toggle</button>
+      <button id="slide-box" type="button">Slide toggle</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>4. DOM Manipulation</h2>
+    <ul id="item-list">
+      <li>Learn selectors</li>
+      <li>Use events</li>
+      <li>Try animations</li>
+    </ul>
+    <button id="add-item" type="button">Add list item</button>
+    <button id="highlight-items" type="button">Highlight list</button>
+  </div>
+
+  <script src="JS/index.js"></script>
+</body>
+</html>
